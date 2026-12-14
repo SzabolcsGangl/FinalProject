@@ -1,9 +1,4 @@
-2026-10-25
-
-
-
-
-I do not have a project partner at the moment. I wish to do the 3-body problem, as detailed in the project ideas: 
+(Project idea is from the suggested list) 
 
 Orbital Motion: Tackling the 3-Body Problem 
 
